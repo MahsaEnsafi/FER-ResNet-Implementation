@@ -10,7 +10,6 @@ data/*
 !data/valid/.gitkeep
 !data/test/.gitkeep
 models/*.pth
-!models/model_resnet18.py
 
 # --- OS Specific ---
 .DS_Store
