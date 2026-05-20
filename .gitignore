@@ -1,0 +1,20 @@
+# --- Python Specific ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Data and Large Files ---
+data/
+models/*.pth
+!models/model_resnet18.py
+
+# --- OS Specific ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Environment ---
+venv/
+env/
+.env
