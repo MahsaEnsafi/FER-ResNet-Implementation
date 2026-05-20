@@ -4,7 +4,11 @@ __pycache__/
 *$py.class
 
 # --- Data and Large Files ---
-data/
+data/*
+!data/.gitkeep
+!data/train/.gitkeep
+!data/valid/.gitkeep
+!data/test/.gitkeep
 models/*.pth
 !models/model_resnet18.py
 
